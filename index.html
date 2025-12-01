@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waroeng Bunda</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fff7e9;
+      color: #4a2c2a;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: #8b3a27;
+      padding: 25px 20px;
+      color: white;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 30px;
+      background-color: #fff3dd;
+      border-bottom: 3px solid #e3d2b5;
+    }
+
+    .hero-text {
+      max-width: 48%;
+    }
+
+    .hero-text h1 {
+      font-size: 38px;
+      margin-bottom: 10px;
+      color: #8a5a2e;
+    }
+
+    .hero-text p {
+      font-size: 16px;
+      line-height: 1.5;
+      color: #5f4631;
+    }
+
+    .hero-img {
+      max-width: 42%;
+    }
+
+    .hero-img img {
+      width: 100%;
+      border-radius: 16px;
+      border: 3px solid #d6c3a6;
+    }
+
+    .menu-section {
+      padding: 50px 20px;
+    }
+
+    .menu-section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .menu-item {
+      background: white;
+      border-radius: 14px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+      transition: 0.3s ease;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-6px);
+    }
+
+    .menu-item img {
+      width: 100%;
+      border-radius: 12px;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .menu-item h3 {
+      margin: 12px 0 5px;
+      font-size: 1.2rem;
+    }
+
+    .menu-item p {
+      color: #8b3a27;
+      font-weight: bold;
+    }
+
+    .contact {
+      padding: 40px 20px;
+      background: #8b3a27;
+      color: white;
+      text-align: center;
+    }
+
+    .contact a {
+      color: yellow;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      background: #f0d9b5;
+      color: #333;
+    }
+
+    @media (max-width: 780px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text {
+        max-width: 100%;
+      }
+      .hero-img {
+        max-width: 85%;
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Waroeng Bunda</h2>
+  <p>Rasa Rumahan • Harga Kantongan</p>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Masakan Rumahan</h1>
+    <p>Fresh setiap hari — dibuat dengan bahan pilihan dan rasa yang selalu ngangenin.</p>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1604908177078-82fbb686f768?auto=format&fit=crop&w=800&q=60" />
+  </div>
+</section>
+
+<section class="menu-section">
+  <h2>Menu Favorit</h2>
+  <div class="menu-grid">
+
+    <!-- MIE GOCENGAN PALING ATAS -->
+    <div class="menu-item">
+      <img src="miegoceng.jpg" />
+      <h3>Mie Gocengan</h3>
+      <p>5K</p>
+    </div>
+
+    <div class="menu-item">
+      <img src="pangsit.jpg" />
+      <h3>Pangsit Isi Ayam</h3>
+      <p>6K</p>
+    </div>
+
+    <div class="menu-item">
+      <img src="takoyaki.jpg" />
+      <h3>Takoyaki Rumahan</h3>
+      <p>5K</p>
+    </div>
+
+    <div class="menu-item">
+      <img src="corndog.jpg" />
+      <h3>Corndog Coklat/Keju</h3>
+      <p>3K</p>
+    </div>
+
+    <div class="menu-item">
+      <img src="kentang.jpg" />
+      <h3>Kentang Goreng</h3>
+      <p>5K</p>
+    </div>
+
+    <div class="menu-item">
+      <img src="esteh.jpg" />
+      <h3>Es Teh</h3>
+      <p>3K</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Pemesanan</h2>
+  <p>Hubungi WhatsApp:</p>
+  <p>
+    <a href="https://wa.me/6281557023737">+62 815-5702-3737</a><br>
+    <a href="https://wa.me/6285861614413">+62 858-6161-4413</a>
+  </p>
+</section>
+
+<footer>
+  © 2025 Waroeng Bunda | Dibuat untuk UMKM Lokal
+</footer>
+
+</body>
+</html>
